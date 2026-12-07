@@ -1,0 +1,14 @@
+.page { max-width: 680px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: 14px; }
+.page h1 { margin: 0; font-size: 22px; }
+.page h2 { margin: 0 0 8px; font-size: 15px; }
+.card { border: 1px solid var(--border); border-radius: 10px; padding: 14px; background: var(--bg2); display: grid; gap: 10px; }
+.card.welcome { border-color: var(--accent); }
+.opt { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.opt > span:first-child { min-width: 170px; }
+.check { display: flex; align-items: flex-start; gap: 8px; }
+.check small { display: block; color: var(--muted); }
+.sizes { display: flex; gap: 6px; flex-wrap: wrap; }
+.sizes label { border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px; background: var(--bg); cursor: pointer; }
+.sizes input { margin-right: 6px; }
+.sample { border: 1px dashed var(--border); border-radius: 8px; padding: 10px; background: var(--bg); }
+kbd { font: 12px ui-monospace, monospace; border: 1px solid var(--border); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; background: var(--bg); }

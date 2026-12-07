@@ -1,0 +1,44 @@
+{
+  "name": "dev-studio",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "build:firefox": "wxt build -b firefox",
+    "zip": "wxt zip",
+    "zip:firefox": "wxt zip -b firefox",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src native-host/src tests",
+    "test": "vitest run",
+    "postinstall": "wxt prepare",
+    "build:host": "node native-host/build.mjs",
+    "install:host": "npm run build:host && node native-host/dist/install.cjs",
+    "uninstall:host": "npm run build:host && node native-host/dist/install.cjs --uninstall",
+    "host:standalone": "npm run build:host && node native-host/dist/host.cjs --standalone",
+    "test:browser": "vite-node e2e/browser-test.mjs",
+    "check": "npm run typecheck && npm run lint && npm test",
+    "screenshots": "node tools/screenshots.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.14.0",
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@wxt-dev/module-react": "^1.1.0",
+    "esbuild": "^0.28.0",
+    "eslint": "^9.14.0",
+    "typescript": "^5.6.3",
+    "typescript-eslint": "^8.13.0",
+    "vite-node": "^2.1.4",
+    "vitest": "^2.1.4",
+    "wxt": "^0.20.0"
+  }
+}

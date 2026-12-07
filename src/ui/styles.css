@@ -1,0 +1,69 @@
+/* Shared look of the extension pages (side panel, popup, settings). */
+:root {
+  --bg: #ffffff; --bg2: #f4f5f7; --fg: #1c1e21; --muted: #5f6672;
+  --border: #e2e4e8; --accent: #4f46e5; --on-accent: #ffffff;
+  --ok: #15803d; --warn: #b45309; --err: #dc2626;
+  --zoom: 1;
+  color-scheme: light;
+}
+/* data-theme is always set by ui/appearance.ts; the media query only covers the moment before the script runs. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) { --bg: #1b1c1f; --bg2: #25262b; --fg: #e8e9ec; --muted: #a3a9b3; --border: #34363c; color-scheme: dark; }
+}
+:root[data-theme='dark'] {
+  --bg: #1b1c1f; --bg2: #25262b; --fg: #e8e9ec; --muted: #a3a9b3;
+  --border: #34363c; --accent: #818cf8; --on-accent: #0b0b14;
+  --ok: #4ade80; --warn: #fbbf24; --err: #f87171;
+  color-scheme: dark;
+}
+
+/* ---------- accessibility options (settings.a11y) ---------- */
+:root[data-contrast] {
+  --bg: #ffffff; --bg2: #ffffff; --fg: #000000; --muted: #1f1f1f;
+  --border: #000000; --accent: #1a1aa8; --on-accent: #ffffff;
+  --ok: #0b5d1e; --warn: #7a3600; --err: #a40000;
+}
+:root[data-contrast][data-theme='dark'] {
+  --bg: #000000; --bg2: #000000; --fg: #ffffff; --muted: #e6e6e6;
+  --border: #ffffff; --accent: #b9c1ff; --on-accent: #000000;
+  --ok: #7dffa8; --warn: #ffd76a; --err: #ff9c9c;
+}
+:root[data-contrast] button, :root[data-contrast] input, :root[data-contrast] select, :root[data-contrast] textarea { border-width: 2px; }
+:root[data-contrast] a { text-decoration: underline; }
+:root[data-spacing] body { line-height: 1.75; letter-spacing: 0.05em; word-spacing: 0.14em; }
+:root[data-spacing] button, :root[data-spacing] input, :root[data-spacing] select { padding-top: 7px; padding-bottom: 7px; }
+:root[data-rm] *, :root[data-rm] *::before, :root[data-rm] *::after {
+  animation: none !important; transition: none !important; scroll-behavior: auto !important;
+}
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+:root[data-focus] :focus-visible, :root[data-focus] :focus { outline: 3px solid var(--accent); outline-offset: 2px; box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 35%, transparent); }
+/* Text size: the whole UI is scaled, so fixed pixel sizes in components scale too. */
+#root { zoom: var(--zoom); }
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 13px/1.45 system-ui, sans-serif; }
+button { font: inherit; cursor: pointer; border: 1px solid var(--border); background: var(--bg2); color: var(--fg); border-radius: 6px; padding: 6px 10px; }
+button:hover:not(:disabled) { border-color: var(--accent); }
+button:disabled { opacity: .5; cursor: default; }
+button.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+button.danger { color: var(--err); }
+input, select, textarea { font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 4px 6px; }
+input[type='checkbox'], input[type='radio'] { padding: 0; }
+code { font-family: ui-monospace, monospace; font-size: 12px; }
+a { color: var(--accent); }
+.muted { color: var(--muted); }
+.row { display: flex; align-items: center; gap: 8px; }
+.grow { flex: 1; min-width: 0; }
+.badge { display: inline-block; white-space: nowrap; padding: 1px 6px; border-radius: 10px; font-size: 11px; background: var(--bg2); border: 1px solid var(--border); }
+.badge.ok { color: var(--ok); } .badge.warn { color: var(--warn); }
+.icon-btn { padding: 2px 8px; min-width: 28px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- tour (ui/Tour.tsx; rendered in <body>, outside the zoomed #root) ---------- */
+.tour-block { position: fixed; inset: 0; z-index: 1000; }
+.tour-hole { position: fixed; z-index: 1001; border: 2px solid var(--accent); border-radius: 8px; box-shadow: 0 0 0 9999px rgba(0, 0, 0, .62); pointer-events: none; transition: all .18s ease; }
+.tour-card { position: fixed; z-index: 1002; width: min(320px, calc(100vw - 16px)); background: var(--bg); color: var(--fg); border: 1px solid var(--border); border-radius: 10px; padding: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); font-size: calc(13px * var(--zoom)); }
+.tour-card h3 { margin: 2px 0 6px; font-size: 1.15em; }
+.tour-card p { margin: 0 0 10px; }
+.tour-card .tour-count { font-size: .85em; color: var(--muted); }
+.tour-card .row { flex-wrap: wrap; }

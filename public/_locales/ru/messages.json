@@ -1,0 +1,6 @@
+{
+  "extName": { "message": "Dev Studio" },
+  "extDescription": { "message": "Cookies, хранилище, заголовки, редиректы, стили, цвета, формы, mock API и записанные тесты в одной боковой панели." },
+  "cmdFillForms": { "message": "Заполнить формы на странице" },
+  "cmdPickColor": { "message": "Пипетка: выбрать цвет на странице" }
+}

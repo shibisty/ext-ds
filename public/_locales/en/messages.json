@@ -1,0 +1,6 @@
+{
+  "extName": { "message": "Dev Studio" },
+  "extDescription": { "message": "Cookies, storage, headers, redirects, styles, colors, forms, API mocks and recorded tests in one side panel." },
+  "cmdFillForms": { "message": "Fill the forms on the page" },
+  "cmdPickColor": { "message": "Eyedropper: pick a color on the page" }
+}

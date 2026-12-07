@@ -1,0 +1,84 @@
+.app { display: flex; flex-direction: column; height: calc(100vh / var(--zoom)); }
+.header { padding: 10px 12px; border-bottom: 1px solid var(--border); background: var(--bg2); }
+.header > .row { flex-wrap: wrap; }
+.header .url { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.nav { display: flex; flex-wrap: wrap; gap: 4px; padding: 8px 12px; border-bottom: 1px solid var(--border); }
+.nav button { padding: 4px 8px; }
+.nav button.active { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.content { flex: 1; overflow: auto; padding: 12px; }
+
+/* ---------- common form and table elements ---------- */
+textarea { width: 100%; min-height: 120px; font-family: ui-monospace, monospace; font-size: 12px; resize: vertical; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; }
+.toolbar .grow { flex: 1; min-width: 80px; }
+.subnav { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 10px; }
+.subnav button.active { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+table.grid { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.grid th, .grid td { text-align: left; padding: 4px 6px; border-bottom: 1px solid var(--border); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.grid th { color: var(--muted); font-weight: 500; font-size: 11px; }
+.grid tbody tr { cursor: pointer; }
+.grid tbody tr:hover, .grid tbody tr.sel { background: var(--bg2); }
+.panel { border: 1px solid var(--border); border-radius: 8px; padding: 10px; margin-top: 10px; background: var(--bg2); }
+.field { display: grid; gap: 2px; margin-bottom: 8px; }
+.field > span { color: var(--muted); font-size: 11px; }
+.field.inline { display: flex; align-items: center; gap: 6px; }
+.fields2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8px; }
+.error { color: var(--err); margin: 6px 0; white-space: pre-wrap; }
+.info { color: var(--ok); margin: 6px 0; }
+.empty { color: var(--muted); padding: 16px 0; text-align: center; }
+
+/* ---------- headers ---------- */
+.rule { display: flex; align-items: flex-start; gap: 6px; padding: 6px 0; border-bottom: 1px solid var(--border); }
+.rule .grow { flex: 1; }
+.sblock.rule { display: block; padding: 0; border-bottom: 1px solid var(--border); }
+.grid td.bad { color: var(--err); }
+details summary { cursor: pointer; margin: 4px 0; }
+
+/* ---------- styles ---------- */
+.elhead { padding: 6px 0; }
+.sblock { border: 1px solid var(--border); border-radius: 8px; margin: 8px 0; background: var(--bg); overflow: hidden; }
+.sblock.inline { border-color: var(--accent); }
+.sblock.override { border-color: var(--ok); }
+.shead, .rhead { display: flex; align-items: center; gap: 6px; padding: 5px 8px; background: var(--bg2); cursor: pointer; }
+.shead .stitle, .rhead .stitle { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ssrc { font-size: 11px; max-width: 80px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.caret { width: 10px; color: var(--muted); }
+.sbody { padding: 6px 8px; }
+table.props { width: 100%; border-collapse: collapse; }
+.props td { padding: 1px 2px; vertical-align: middle; }
+.props .pname { width: 38%; max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: ui-monospace, monospace; font-size: 12px; color: var(--accent); }
+.props .peq, .addprop .peq { width: 14px; text-align: center; color: var(--muted); }
+.props .pact { width: 28px; text-align: right; }
+.props .pact button { padding: 0 6px; }
+.props tr.lost td:not(.pact) { text-decoration: line-through; opacity: .55; }
+.props tr.lost input { text-decoration: line-through; }
+.valwrap { display: inline-flex; align-items: center; gap: 4px; width: 100%; }
+.valwrap input { flex: 1; min-width: 0; font-family: ui-monospace, monospace; font-size: 12px; border-color: transparent; background: transparent; }
+.valwrap input:hover, .valwrap input:focus { border-color: var(--border); background: var(--bg); }
+.valwrap input.invalid { color: var(--err); border-color: var(--err); }
+.swatch { width: 12px; height: 12px; border: 1px solid var(--border); border-radius: 3px; flex: none; }
+.addprop { display: flex; align-items: center; gap: 4px; margin-top: 6px; }
+.addprop input { flex: 1; min-width: 0; font-family: ui-monospace, monospace; font-size: 12px; }
+.rrow { border-bottom: 1px solid var(--border); }
+.rrow .rhead { background: transparent; }
+.rrow .rhead:hover { background: var(--bg2); }
+
+/* ---------- colors ---------- */
+.swatches { display: flex; flex-wrap: wrap; gap: 6px; }
+.sw { width: 28px; height: 28px; padding: 0; border-radius: 6px; border: 1px solid var(--border); }
+.sw.sel { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+/* ---------- forms ---------- */
+.maprow { display: grid; gap: 4px; padding: 8px 0; border-bottom: 1px solid var(--border); }
+.maprow input[type='text'], .maprow input:not([type]) { min-width: 0; }
+
+/* ---------- mock ---------- */
+pre.calls { margin: 2px 0 6px; max-height: 180px; overflow: auto; white-space: pre-wrap; word-break: break-all; font: 12px/1.4 ui-monospace, monospace; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 6px; }
+
+/* ---------- tests ---------- */
+.step { display: flex; align-items: flex-start; gap: 6px; padding: 5px 4px; border-bottom: 1px solid var(--border); }
+.step.running { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.step.failed { background: color-mix(in srgb, var(--err) 10%, transparent); }
+.sicon { width: 14px; text-align: center; font-weight: 700; }
+.sicon.passed { color: var(--ok); } .sicon.failed { color: var(--err); } .sicon.running { color: var(--accent); } .sicon.skipped { color: var(--muted); }
+.panel.rec { border-color: var(--err); }

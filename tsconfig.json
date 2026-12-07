@@ -1,0 +1,5 @@
+{
+  "extends": "./.wxt/tsconfig.json",
+  "compilerOptions": { "strict": true, "jsx": "react-jsx" },
+  "include": ["src", "native-host/src", "tests", "wxt.config.ts", ".wxt/wxt.d.ts"]
+}
