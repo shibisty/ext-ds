@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Cookie-uri, stocare, anteturi, redirecționări, stiluri, culori, formulare, mock-uri API și teste înregistrate într-un panou lateral."
+  },
+  "cmdFillForms": {
+    "message": "Completează formularele din pagină"
+  },
+  "cmdPickColor": {
+    "message": "Pipetă: alege o culoare din pagină"
+  }
+}

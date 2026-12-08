@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Kolačići, pohrana, zaglavlja, preusmjeravanja, stilovi, boje, obrasci, API mockovi i snimljeni testovi na jednoj bočnoj ploči."
+  },
+  "cmdFillForms": {
+    "message": "Ispuni obrasce na stranici"
+  },
+  "cmdPickColor": {
+    "message": "Pipeta: odaberi boju sa stranice"
+  }
+}

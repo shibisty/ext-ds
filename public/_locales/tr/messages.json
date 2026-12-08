@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Çerezler, depolama, üstbilgiler, yönlendirmeler, stiller, renkler, formlar, API mock'ları ve kayıtlı testler tek bir yan panelde."
+  },
+  "cmdFillForms": {
+    "message": "Sayfadaki formları doldur"
+  },
+  "cmdPickColor": {
+    "message": "Damlalık: sayfadan renk seç"
+  }
+}

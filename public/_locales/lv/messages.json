@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Sīkfaili, krātuve, galvenes, pāradresācijas, stili, krāsas, veidlapas, API imitācijas un ierakstīti testi vienā sānu panelī."
+  },
+  "cmdFillForms": {
+    "message": "Aizpildīt lapas veidlapas"
+  },
+  "cmdPickColor": {
+    "message": "Pipete: izvēlēties krāsu lapā"
+  }
+}

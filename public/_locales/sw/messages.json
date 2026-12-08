@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Vidakuzi, hifadhi, vichwa, uelekezaji upya, mitindo, rangi, fomu, mock za API na majaribio yaliyorekodiwa katika paneli moja."
+  },
+  "cmdFillForms": {
+    "message": "Jaza fomu kwenye ukurasa"
+  },
+  "cmdPickColor": {
+    "message": "Kidondoshi: chagua rangi kwenye ukurasa"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Evästeet, tallennustila, otsakkeet, ohjaukset, tyylit, värit, lomakkeet, API-mockit ja tallennetut testit yhdessä sivupaneelissa."
+  },
+  "cmdFillForms": {
+    "message": "Täytä sivun lomakkeet"
+  },
+  "cmdPickColor": {
+    "message": "Pipetti: valitse väri sivulta"
+  }
+}

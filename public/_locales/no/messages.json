@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Informasjonskapsler, lagring, headere, omdirigeringer, stiler, farger, skjemaer, API-mocker og innspilte tester i ett sidepanel."
+  },
+  "cmdFillForms": {
+    "message": "Fyll ut skjemaene på siden"
+  },
+  "cmdPickColor": {
+    "message": "Pipette: velg en farge på siden"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Cookies, opslag, headers, omleidingen, stijlen, kleuren, formulieren, API-mocks en opgenomen tests in één zijpaneel."
+  },
+  "cmdFillForms": {
+    "message": "Formulieren op de pagina invullen"
+  },
+  "cmdPickColor": {
+    "message": "Pipet: kies een kleur op de pagina"
+  }
+}

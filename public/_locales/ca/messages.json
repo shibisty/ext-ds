@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Galetes, emmagatzematge, capçaleres, redireccions, estils, colors, formularis, mocks d'API i proves gravades en un tauler lateral."
+  },
+  "cmdFillForms": {
+    "message": "Omple els formularis de la pàgina"
+  },
+  "cmdPickColor": {
+    "message": "Comptagotes: tria un color de la pàgina"
+  }
+}

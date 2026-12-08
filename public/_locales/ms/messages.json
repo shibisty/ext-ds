@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Kuki, storan, pengepala, ubah hala, gaya, warna, borang, mock API dan ujian yang dirakam dalam satu panel sisi."
+  },
+  "cmdFillForms": {
+    "message": "Isi borang pada halaman"
+  },
+  "cmdPickColor": {
+    "message": "Penitis mata: pilih warna pada halaman"
+  }
+}

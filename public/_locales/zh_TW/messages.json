@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Cookie、儲存空間、標頭、重新導向、樣式、色彩、表單、API 模擬與錄製的測試，盡在一個側邊面板。"
+  },
+  "cmdFillForms": {
+    "message": "填寫頁面上的表單"
+  },
+  "cmdPickColor": {
+    "message": "滴管：從頁面選取色彩"
+  }
+}

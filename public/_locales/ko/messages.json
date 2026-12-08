@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "쿠키, 저장소, 헤더, 리디렉션, 스타일, 색상, 양식, API 모의 응답, 녹화된 테스트를 하나의 사이드 패널에서."
+  },
+  "cmdFillForms": {
+    "message": "페이지의 양식 채우기"
+  },
+  "cmdPickColor": {
+    "message": "스포이트: 페이지에서 색상 선택"
+  }
+}

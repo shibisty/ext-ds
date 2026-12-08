@@ -83,6 +83,7 @@ The two browser commands need a Chromium for Playwright: run `npx playwright ins
 * The language is `auto` (follows the browser) or fixed in the settings; changing it reloads the open extension pages
   and rebuilds the context menu.
 * The extension name, description and shortcut labels shown by the browser come from `public/_locales/<lang>/messages.json`.
+  They are translated into all 54 locales of the Chrome Web Store; the interface itself has three languages and falls back to English.
 * To add a language: add `src/shared/i18n/<lang>.ts`, register it in `core.ts` (`Lang`, `LANGS`, `DICTS`, `resolveLang`),
   in the `lang` type in `shared/types.ts`, in the test, and add a `_locales` folder.
 

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Cookie, archiviazione, intestazioni, reindirizzamenti, stili, colori, moduli, mock di API e test registrati in un pannello laterale."
+  },
+  "cmdFillForms": {
+    "message": "Compila i moduli della pagina"
+  },
+  "cmdPickColor": {
+    "message": "Contagocce: scegli un colore dalla pagina"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Küpsised, salvestusruum, päised, ümbersuunamised, stiilid, värvid, vormid, API mock'id ja salvestatud testid ühel külgpaneelil."
+  },
+  "cmdFillForms": {
+    "message": "Täida lehe vormid"
+  },
+  "cmdPickColor": {
+    "message": "Pipett: vali lehelt värv"
+  }
+}

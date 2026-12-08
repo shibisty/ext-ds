@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Slapukai, saugykla, antraštės, peradresavimai, stiliai, spalvos, formos, API imitacijos ir įrašyti testai viename šoniniame skyde."
+  },
+  "cmdFillForms": {
+    "message": "Užpildyti puslapio formas"
+  },
+  "cmdPickColor": {
+    "message": "Pipetė: pasirinkti spalvą puslapyje"
+  }
+}

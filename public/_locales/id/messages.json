@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Cookie, penyimpanan, header, pengalihan, gaya, warna, formulir, mock API, dan pengujian terekam dalam satu panel samping."
+  },
+  "cmdFillForms": {
+    "message": "Isi formulir di halaman"
+  },
+  "cmdPickColor": {
+    "message": "Pipet: pilih warna di halaman"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Piškotki, shramba, glave, preusmeritve, slogi, barve, obrazci, posnemanje API-jev in posneti testi v eni stranski plošči."
+  },
+  "cmdFillForms": {
+    "message": "Izpolni obrazce na strani"
+  },
+  "cmdPickColor": {
+    "message": "Kapalka: izberi barvo na strani"
+  }
+}

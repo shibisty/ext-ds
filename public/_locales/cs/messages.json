@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Cookies, úložiště, hlavičky, přesměrování, styly, barvy, formuláře, mocky API a nahrané testy v jednom bočním panelu."
+  },
+  "cmdFillForms": {
+    "message": "Vyplnit formuláře na stránce"
+  },
+  "cmdPickColor": {
+    "message": "Kapátko: vybrat barvu na stránce"
+  }
+}

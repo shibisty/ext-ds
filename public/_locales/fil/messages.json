@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Cookies, storage, header, redirect, style, kulay, form, API mock at mga na-record na test sa iisang side panel."
+  },
+  "cmdFillForms": {
+    "message": "Punan ang mga form sa page"
+  },
+  "cmdPickColor": {
+    "message": "Eyedropper: pumili ng kulay sa page"
+  }
+}

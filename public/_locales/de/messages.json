@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Cookies, Speicher, Header, Weiterleitungen, Styles, Farben, Formulare, API-Mocks und aufgezeichnete Tests in einer Seitenleiste."
+  },
+  "cmdFillForms": {
+    "message": "Formulare auf der Seite ausfüllen"
+  },
+  "cmdPickColor": {
+    "message": "Pipette: Farbe auf der Seite auswählen"
+  }
+}

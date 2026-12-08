@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "ኩኪዎች፣ ማከማቻ፣ ራስጌዎች፣ ማዞሪያዎች፣ ቅጦች፣ ቀለሞች፣ ቅጾች፣ የAPI ሞኮች እና የተቀረጹ ሙከራዎች በአንድ የጎን ፓነል።"
+  },
+  "cmdFillForms": {
+    "message": "በገጹ ላይ ያሉ ቅጾችን ሙላ"
+  },
+  "cmdPickColor": {
+    "message": "ቀለም መምረጫ፦ ከገጹ ቀለም ምረጥ"
+  }
+}

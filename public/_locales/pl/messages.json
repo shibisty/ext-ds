@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Ciasteczka, pamięć, nagłówki, przekierowania, style, kolory, formularze, mocki API i nagrane testy w jednym panelu bocznym."
+  },
+  "cmdFillForms": {
+    "message": "Wypełnij formularze na stronie"
+  },
+  "cmdPickColor": {
+    "message": "Pipeta: wybierz kolor ze strony"
+  }
+}

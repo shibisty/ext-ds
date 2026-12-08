@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Cookie、ストレージ、ヘッダー、リダイレクト、スタイル、カラー、フォーム、APIモック、記録したテストを1つのサイドパネルに。"
+  },
+  "cmdFillForms": {
+    "message": "ページのフォームに入力"
+  },
+  "cmdPickColor": {
+    "message": "スポイト：ページから色を選択"
+  }
+}

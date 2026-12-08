@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Sütik, tárhely, fejlécek, átirányítások, stílusok, színek, űrlapok, API-mockok és rögzített tesztek egyetlen oldalpanelen."
+  },
+  "cmdFillForms": {
+    "message": "Az oldal űrlapjainak kitöltése"
+  },
+  "cmdPickColor": {
+    "message": "Pipetta: szín kiválasztása az oldalról"
+  }
+}

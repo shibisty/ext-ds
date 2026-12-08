@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "עוגיות, אחסון, כותרות, הפניות, סגנונות, צבעים, טפסים, הדמיות API ובדיקות מוקלטות בחלונית צד אחת."
+  },
+  "cmdFillForms": {
+    "message": "מילוי הטפסים בדף"
+  },
+  "cmdPickColor": {
+    "message": "טפטפת: בחירת צבע מהדף"
+  }
+}

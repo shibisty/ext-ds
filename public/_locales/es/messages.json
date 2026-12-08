@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Cookies, almacenamiento, cabeceras, redirecciones, estilos, colores, formularios, mocks de API y pruebas grabadas en un panel."
+  },
+  "cmdFillForms": {
+    "message": "Rellenar los formularios de la página"
+  },
+  "cmdPickColor": {
+    "message": "Cuentagotas: elegir un color de la página"
+  }
+}

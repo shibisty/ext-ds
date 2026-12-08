@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Cookie、存储、请求头、重定向、样式、颜色、表单、API 模拟和录制的测试，尽在一个侧边栏。"
+  },
+  "cmdFillForms": {
+    "message": "填写页面上的表单"
+  },
+  "cmdPickColor": {
+    "message": "取色器：从页面选取颜色"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "कुकी, स्टोरेज, हेडर, रीडायरेक्ट, स्टाइल, रंग, फ़ॉर्म, API मॉक और रिकॉर्ड किए गए टेस्ट — सब एक साइड पैनल में।"
+  },
+  "cmdFillForms": {
+    "message": "पेज के फ़ॉर्म भरें"
+  },
+  "cmdPickColor": {
+    "message": "आईड्रॉपर: पेज से रंग चुनें"
+  }
+}

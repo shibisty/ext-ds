@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Dev Studio"
+  },
+  "extDescription": {
+    "message": "Cookie, bộ nhớ, header, chuyển hướng, kiểu, màu sắc, biểu mẫu, mock API và bài kiểm thử đã ghi trong một bảng bên."
+  },
+  "cmdFillForms": {
+    "message": "Điền các biểu mẫu trên trang"
+  },
+  "cmdPickColor": {
+    "message": "Ống hút màu: chọn màu trên trang"
+  }
+}
